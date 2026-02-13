@@ -1,4 +1,4 @@
-package com.fede.libreria.model;
+package com.fede.libreria.entity;
 
 
 import jakarta.persistence.*;
@@ -28,7 +28,7 @@ public class Libro {
     public Libro() {
     }
 
-    public Libro(long id, String titulo, String autor, String editorial, String isbn, int stock) {
+    public Libro(Long id, String titulo, String autor, String editorial, String isbn, int stock) {
         this.id = id;
         this.titulo = titulo;
         this.autor = autor;
@@ -38,11 +38,11 @@ public class Libro {
     }
 
 
-    public long getId() {
+    public Long getId() {
         return id;
     }
 
-    public void setId(long id) {
+    public void setId(Long id) {
         this.id = id;
     }
 
